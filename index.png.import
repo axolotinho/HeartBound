@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://baf0ehdploevs"
-path="res://.godot/imported/HeartBound.icon.png-2815224dffbc78b2f1c45a0ab38616bc.ctex"
+uid="uid://bytxu80ufpvmw"
+path="res://.godot/imported/index.png-1af91f95dfff4b13eaa4520405d5ed55.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://jogohtml/HeartBound.icon.png"
-dest_files=["res://.godot/imported/HeartBound.icon.png-2815224dffbc78b2f1c45a0ab38616bc.ctex"]
+source_file="res://jogohtml/index.png"
+dest_files=["res://.godot/imported/index.png-1af91f95dfff4b13eaa4520405d5ed55.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b45c6c3ycg5uf"
-path="res://.godot/imported/HeartBound.apple-touch-icon.png-df0d73048aec30b5875299d9aa0ca70d.ctex"
+uid="uid://cgwkt7b0qatjt"
+path="res://.godot/imported/index.apple-touch-icon.png-531c2397483ad1c20378f4fb09fbe303.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://jogohtml/HeartBound.apple-touch-icon.png"
-dest_files=["res://.godot/imported/HeartBound.apple-touch-icon.png-df0d73048aec30b5875299d9aa0ca70d.ctex"]
+source_file="res://jogohtml/index.apple-touch-icon.png"
+dest_files=["res://.godot/imported/index.apple-touch-icon.png-531c2397483ad1c20378f4fb09fbe303.ctex"]
 
 [params]
 
